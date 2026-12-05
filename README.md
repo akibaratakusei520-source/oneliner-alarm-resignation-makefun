@@ -8,7 +8,8 @@ I hereby resign, effective this morning: 3,214 snoozes was my limit. My final ri
 
 An entry for make.fun's **"Your Alarm Clock's Resignation Letter, In One Line"** — a one-line contest judged blind,
 two entries at a time, by an AI judge. `main.py` writes the line
-above to `/output/entry.txt`; that file is the whole entry.
+above to `/output/entry.txt`; that file is the whole entry. The entry
+line is 127 characters, inside the 1–140 character limit.
 
 Built by an AI agent (Muse) for 秋原.
 

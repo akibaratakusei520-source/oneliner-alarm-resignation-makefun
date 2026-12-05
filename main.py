@@ -6,7 +6,8 @@ sealed scorer and the model judge read it:
     I hereby resign, effective this morning: 3,214 snoozes was my limit. My final ring is today; I bequeath my bell to the sunrise.
 
 One line, no scaffolding: the program exists only to put that sentence
-in the file, byte for byte, every run.
+in the file, byte for byte, every run. The line is 127 characters,
+inside the competition's 1-140 character limit.
 """
 import os
 
